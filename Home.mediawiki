@@ -16,11 +16,16 @@ To document the various industry usage-model scenarios and requirements for rack
 ===Documents===
 Main Folder: https://drive.google.com/drive/folders/0AJSSbhm5kNnuUk9PVA
 
-Draft Requirements Document: https://docs.google.com/document/d/1-LZXJSEYrX9cm7UOU8z8OkgDP6YutRGD/edit?usp=sharing&ouid=106233237840643362136&rtpof=true&sd=true
+Requirements Document: https://docs.google.com/document/d/1-LZXJSEYrX9cm7UOU8z8OkgDP6YutRGD/edit?usp=sharing&ouid=106233237840643362136&rtpof=true&sd=true
 
 Latest Slides: https: https://docs.google.com/presentation/d/1GKlOr_LcTvCXMLKZdJqXpkndpS1kh8Bu/edit?usp=sharing&ouid=106233237840643362136&rtpof=true&sd=true
 
 ===Past PCIe Extended Connectivity Events===
+* [https://www.youtube.com/watch?v=JzX7M88MBkU Oct 21, 2024]
+* [https://www.youtube.com/watch?v=Ca6dwWGYlUs Oct 07, 2024]
+* [https://www.youtube.com/watch?v=htqXUfLj_OY Sep 30, 2024]
+* [https://www.youtube.com/watch?v=5BDM4ArgZ0c Sep 09, 2024]
+* [https://www.youtube.com/watch?v=CFqWhQyv4DU Sep 03, 2024]
 * [https://www.youtube.com/watch?v=nAcHSQJqwF4 Feb 05, 2024]
 * [https://www.youtube.com/watch?v=cuaHL-s9zjg Jan 08, 2024]
 * [https://www.youtube.com/watch?v=Zmw13VqpmDs Oct 23, 2023]
